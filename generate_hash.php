@@ -1,0 +1,1 @@
+echo password_hash('Artyyr2025', PASSWORD_DEFAULT) . PHP_EOL;

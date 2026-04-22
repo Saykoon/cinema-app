@@ -1,0 +1,76 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHP
+vendor/
+composer.phar
+composer.lock
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Configuration files (sensitive)
+config/db.php
+config/production.php
+.env*
+
+# Log files
+logs/
+*.log
+
+# Cache files
+cache/
+temp/
+tmp/
+
+# Backup files
+*.backup
+*.bak
+*.sql
+
+# Node.js (if using frontend tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+dist/
+build/
+
+# User uploaded files (adjust as needed)
+uploads/
+user_images/
+
+# Binary installer files accidentally placed in images/
+images/*.exe
+images/*.msi
+images/*.dmg
+images/*.pkg
+
+# Database dumps
+*.sql
+*.dump
+
+# PHPUnit
+.phpunit.result.cache
+coverage/
+
+# Testing
+tests/_output/*
+tests/_data/*
+tests/_support/_generated/*
