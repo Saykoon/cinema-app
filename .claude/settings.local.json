@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(grep -rn \"//\" c:/xampp/htdocs/moje-kino/*.php c:/xampp/htdocs/moje-kino/config/*.php)"
-    ]
-  }
-}
